@@ -21,11 +21,7 @@ LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 LOCAL_MODULE := TurboAdapter
 LOCAL_MODULE_TAGS := optional
-ifneq ($(filter Google google,$(PRODUCT_MANUFACTURER)),)
 LOCAL_SRC_FILES := TurboAdapter.apk
-else
-LOCAL_SRC_FILES := TurboAdapter_NoBatt.apk
-endif
 LOCAL_CERTIFICATE := platform
 LOCAL_MODULE_CLASS := APPS
 LOCAL_SYSTEM_EXT_MODULE := true

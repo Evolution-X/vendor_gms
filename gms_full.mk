@@ -31,8 +31,7 @@ endif
 
 # Tensorflow
 PRODUCT_PACKAGES += \
-    libtensorflowlite_jni \
-    MagicPortraitSymLink
+    libtensorflowlite_jni
 
 # product/app
 PRODUCT_PACKAGES += \

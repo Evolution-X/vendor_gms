@@ -8,5 +8,9 @@
         <permission name="android.permission.MANAGE_USB"/>
         <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
         <permission name="android.permission.REAL_GET_TASKS"/>
+        <permission name="android.permission.BLUETOOTH_PRIVILEGED"/>
+        <permission name="android.permission.WATCH_APPOPS"/>
+        <permission name="android.permission.READ_DREAM_STATE"/>
+        <permission name="android.permission.WRITE_DREAM_STATE"/>
     </privapp-permissions>
 </permissions>
